@@ -1,0 +1,226 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("images/panels.jpg") center / cover no-repeat fixed;
+  min-height: 100vh;
+  color: #ffffff;
+  line-height: 1.6;
+}
+h1, h2 {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+.header {
+  background-color: rgba(29, 78, 216, 0.85);
+  color: #ffffff;
+  padding: 25px 20px;
+  margin: 0 0 5px 0;
+  border-bottom: 3px solid #facc15;
+  text-align: center;
+}
+.header h1 {
+  margin: 0 0 5px 0;
+  padding: 0;
+}
+.header p {
+  margin: 0;
+  padding: 0;
+}
+.nav {
+  background-color: rgba(29, 78, 216, 0.85);
+  padding: 5px 10px;
+  margin: 0 0 15px 0;
+  border: 2px solid #facc15;
+  position: sticky;
+  top: 0;
+}
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.nav a {
+  display: block;
+  padding: 12px 28px;
+  margin: 4px 0;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.nav a:hover,
+.nav a:focus {
+  background-color: #facc15;
+  border-color: #ffffff;
+  color: #1e3a8a;
+  text-shadow: none;
+}
+.nav a.active {
+  border-bottom: 3px solid #facc15;
+  border-radius: 0;
+}
+.main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 30px;
+  border: 2px solid #facc15;
+  border-radius: 8px;
+  background-color: rgba(15, 23, 42, 0.75);
+  color: #ffffff;
+}
+.main hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+  margin: 20px 0;
+}
+.main img {
+  display: block;
+  max-width: 100%;
+  width: 600px;
+  height: auto;
+  border: 3px solid #facc15;
+  border-radius: 6px;
+  padding: 8px;
+  margin: 15px auto;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+.footer {
+  background-color: rgba(29, 78, 216, 0.85);
+  color: #ffffff;
+  text-align: center;
+  padding: 18px 20px;
+  margin: 25px 0 0 0;
+  border-top: 3px solid #facc15;
+}
+.form-group {
+  margin: 0 0 18px 0;
+  padding: 0;
+  border: none;
+}
+.form-group label,
+.form-group legend {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #ffffff;
+}
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="number"],
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 0;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 16px;
+  font-family: inherit;
+}
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #facc15;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+fieldset.form-group {
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 6px;
+  padding: 12px 16px;
+}
+fieldset.form-group legend {
+  padding: 0 8px;
+  margin-bottom: 0;
+}
+.radio-label {
+  display: inline-block;
+  margin: 4px 20px 4px 0;
+  font-weight: 400;
+  color: #ffffff;
+  cursor: pointer;
+}
+.radio-label input {
+  margin-right: 6px;
+  accent-color: #facc15;
+}
+.submit-btn {
+  display: block;
+  padding: 14px 40px;
+  margin: 10px auto 0;
+  border: 2px solid #facc15;
+  border-radius: 6px;
+  background-color: #facc15;
+  color: #1e3a8a;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.submit-btn:hover,
+.submit-btn:focus {
+  background-color: transparent;
+  color: #facc15;
+}
+.thank-you {
+  text-align: center;
+  padding: 30px 10px;
+}
+.visit-us h2 {
+  margin: 0 0 15px 0;
+  text-align: center;
+}
+.company-info {
+  font-style: normal;
+  text-align: center;
+  padding: 0 0 15px 0;
+  margin: 0 0 20px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+.company-info p {
+  margin: 4px 0;
+  padding: 0;
+}
+.company-info a {
+  color: #facc15;
+  text-decoration: none;
+}
+.company-info a:hover,
+.company-info a:focus {
+  text-decoration: underline;
+}
+.map-frame {
+  border: 3px solid #facc15;
+  border-radius: 6px;
+  padding: 8px;
+  margin: 0;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+.map-frame iframe {
+  display: block;
+  width: 100%;
+  border-radius: 4px;
+}
+@media (max-width: 500px) {
+  .nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+}

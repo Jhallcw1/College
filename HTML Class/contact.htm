@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Pasadena Solar Power</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Contact Us</h1>
+    <p>Tell us about your home and we'll take it from there</p>
+  </header>
+  <nav class="nav">
+    <ul>
+      <li><a href="index.htm">Home</a></li>
+      <li><a href="services.htm">Services</a></li>
+      <li><a href="contact.htm" class="active">Contact</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section class="main">
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="name">Name *</label>
+          <input type="text" id="name" name="name" placeholder="Jane Smith" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone *</label>
+          <input type="tel" id="phone" name="phone" placeholder="(310) 555-0123" required>
+        </div>
+        <div class="form-group">
+          <label for="address">Street Address</label>
+          <input type="text" id="address" name="address" placeholder="123 Colorado Blvd, Pasadena, CA">
+        </div>
+        <div class="form-group">
+          <label for="bill">Average Monthly Electricity Bill ($)</label>
+          <input type="number" id="bill" name="bill" min="0" step="1" placeholder="250">
+        </div>
+        <fieldset class="form-group">
+          <legend>Roof Type</legend>
+          <label class="radio-label"><input type="radio" name="roof" value="flat"> Flat</label>
+          <label class="radio-label"><input type="radio" name="roof" value="composition-shingle"> Composition Shingle</label>
+          <label class="radio-label"><input type="radio" name="roof" value="spanish-tile"> Spanish Tile</label>
+        </fieldset>
+        <fieldset class="form-group">
+          <legend>Battery Requested</legend>
+          <label class="radio-label"><input type="radio" name="battery" value="yes"> Yes</label>
+          <label class="radio-label"><input type="radio" name="battery" value="no"> No</label>
+        </fieldset>
+        <div class="form-group">
+          <label for="notes">Notes:</label>
+          <textarea id="notes" name="notes" rows="5" placeholder="Anything else we should know?"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+      <div id="thank-you" class="thank-you" hidden>
+        <h2>Thank you!</h2>
+        <p>We received your information and will contact you within one business day to schedule your free consultation.</p>
+      </div>
+    </section>
+    <section class="main visit-us">
+      <h2>Visit Us</h2>
+      <address class="company-info">
+        <p><strong>Pasadena Solar</strong></p>
+        <p>135 S Fair Oaks Ave, Pasadena, CA 91105</p>
+        <p>Phone: <a href="tel:+13102698726">(310) 269-8726</a></p>
+        <p>Email: <a href="mailto:info@PasadenaSolar.com">info@PasadenaSolar.com</a></p>
+      </address>
+      <div class="map-frame">
+        <iframe
+          src="https://maps.google.com/maps?q=135%20S%20Fair%20Oaks%20Ave%2C%20Pasadena%2C%20CA%2091105&output=embed"
+          width="100%"
+          height="350"
+          style="border:0;"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Map showing Pasadena Solar at 135 S Fair Oaks Ave, Pasadena, CA 91105">
+        </iframe>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>&copy; 2026 Pasadena Solar Power. All rights reserved. Contact Us: (310) 269-8726. info@PasadenaSolar.com</p>
+  </footer>
+  <script>
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      this.hidden = true;
+      document.getElementById("thank-you").hidden = false;
+    });
+  </script>
+</body>
+</html>
